@@ -17,12 +17,13 @@
     "npm:pi-observational-memory",
     "npm:pi-continue",
     "npm:@tintinweb/pi-subagents",
-    "npm:pi-free"
+    "npm:pi-free",
+    "npm:pi-hashline-edit"
   ],
   "lastChangelogVersion": "0.84.1",
   "theme": "dark",
-  "defaultProvider": "MOMO",
-  "defaultModel": "glm-5.2",
+  "defaultProvider": "amar-coding-plan",
+  "defaultModel": "qwen3.8-max",
   "defaultThinkingLevel": "high",
   "compaction": {
     "enabled": true,
