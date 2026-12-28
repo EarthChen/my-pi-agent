@@ -1,10 +1,10 @@
 {
+  "defaultModel": "gpt-6.3-astra",
+  "defaultProvider": "openai",
   "packages": [
     "npm:pi-web-access",
     "npm:pi-mcp-adapter",
-    "npm:context-mode",
     "npm:pi-lens",
-    "npm:pi-simplify",
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:@juicesharp/rpiv-todo",
     "npm:@narumitw/pi-statusline",
@@ -12,35 +12,43 @@
     "npm:pi-btw",
     "npm:pi-codex-goal",
     "npm:pi-cache-optimizer",
-    "npm:pi-workspace-history",
     "npm:pi-wtf",
-    "npm:pi-observational-memory",
-    "npm:pi-continue",
     "npm:@tintinweb/pi-subagents",
-    "npm:pi-free",
-    "npm:pi-hashline-edit"
+    "npm:@vanillagreen/pi-output-policy",
+    "npm:@earthchen/pi-skill-hint",
+    "npm:pi-context-view",
+    "npm:billion-context",
+    "npm:@k03mad/pi-tool-background"
   ],
-  "lastChangelogVersion": "0.84.1",
+  "lastChangelogVersion": "1.12.0",
   "theme": "dark",
-  "defaultProvider": "amar-coding-plan",
-  "defaultModel": "qwen3.8-max",
-  "defaultThinkingLevel": "high",
+  "defaultThinkingLevel": "medium",
   "compaction": {
     "enabled": true,
     "reserveTokens": 32768,
     "keepRecentTokens": 40000
   },
-  "observational-memory": {
-    "observeAfterTokens": 10000,
-    "reflectAfterTokens": 20000,
-    "compactAfterTokens": 81000,
-    "compactAfterTokensMode": "ratio",
-    "compactAfterTokensRatio": 0.6,
-    "observationsPoolMaxTokens": 20000,
-    "observationsPoolTargetTokens": 10000,
-    "agentMaxTurns": 16,
-    "passive": false,
-    "debugLog": false
+  "hideThinkingBlock": true,
+  "terminal": {
+    "showTerminalProgress": true
   },
-  "hideThinkingBlock": true
+  "extensions": [
+    "-builtin:mcp"
+  ],
+  "defaultTools": [
+    "+codemode",
+    "+tool_search"
+  ],
+  "codemode": {
+    "mode": "on"
+  },
+  "kendex": {
+    "extensionManager": {
+      "config": {
+        "@vanillagreen/pi-output-policy": {
+          "policyMode": "compact"
+        }
+      }
+    }
+  }
 }
