@@ -1,12 +1,15 @@
 {
   "defaultModel": "gpt-6.3-astra",
   "defaultProvider": "openai",
+  "enabledModels": [
+    "openai/*",
+    "magpie/**"
+  ],
   "packages": [
     "npm:pi-web-access",
     "npm:pi-mcp-adapter",
     "npm:pi-lens",
     "npm:@juicesharp/rpiv-ask-user-question",
-    "npm:@juicesharp/rpiv-todo",
     "npm:@narumitw/pi-statusline",
     "npm:@ff-labs/pi-fff",
     "npm:pi-btw",
@@ -18,7 +21,11 @@
     "npm:@earthchen/pi-skill-hint",
     "npm:pi-context-view",
     "npm:billion-context",
-    "npm:@k03mad/pi-tool-background"
+    "npm:@k03mad/pi-tool-background",
+    "../../ai-work/pi-cc-todo",
+    "npm:@howaboua/pi-codex-imagegen",
+    "npm:@saifymatteo/pi-cell-actions",
+    "npm:@k03mad/pi-ui-clean-copy"
   ],
   "lastChangelogVersion": "1.12.0",
   "theme": "dark",
