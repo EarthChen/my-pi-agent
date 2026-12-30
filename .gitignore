@@ -1,6 +1,22 @@
 # Credentials & secrets
 auth.json
 models.json
+mcp-auth.json
+mcp-project-approvals.json
+extensions/magpie.ts
+*.json.before-*
+*.json.bak*
+backup-*/
+cc-before-integration.*/
+todo-backup.*/
+
+# Only the three reviewed plugin configs belong in this public repo.
+/config/*
+!/config/*/
+/config/*/*
+!/config/billion-context/billion-context.json
+!/config/pi-cc-todo/config.json
+!/config/rpiv-ask-user-question/config.json
 
 # Session transcripts (may contain sensitive conversation content)
 sessions/
@@ -12,6 +28,12 @@ extensions/orca-*
 node_modules/
 
 # Runtime caches & local state (machine-generated, not portable)
+mcp-last-seen-version.json
+pi-web-access/last-seen-version.json
+pi-cache-optimizer-stats.d/
+fff/
+stream-diag/
+extensions/stream-observer.ts
 mcp-cache.json
 mcp-npx-cache.json
 mcp-onboarding.json

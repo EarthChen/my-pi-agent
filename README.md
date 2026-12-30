@@ -9,6 +9,8 @@
 ```bash
 git clone git@github.com:EarthChen/my-pi-agent.git ~/.pi/agent
 cd ~/.pi/agent
+./scripts/setup-config.sh --install
+./scripts/setup-config.sh --check
 ```
 
 1. **准备本地待办扩展。** `settings.json` 中的 `../../ai-work/pi-cc-todo` 相对于 `~/.pi/agent` 解析，即 `~/ai-work/pi-cc-todo`。将该项目放到此处，或把路径改为实际位置。没有该项目时，从 `packages` 中移除这一项。
@@ -25,6 +27,21 @@ cd ~/.pi/agent
 | `subagents.json` | 子代理工具描述与工作流工具的可见性。 |
 | `pi-statusline.json` | `@narumitw/pi-statusline` 状态栏设置。 |
 | `AGENTS.md`、`CLAUDE.md` | 工作规则、验证要求及子代理模型分层。`CLAUDE.md` 是指向 `AGENTS.md` 的符号链接。 |
+
+## 管理外部插件配置
+
+`scripts/setup-config.sh` 只管理下列三个文件。真实文件在仓库的 `config/` 下，插件仍从 `~/.config/` 下的同名软链接读取。设置了绝对路径 `XDG_CONFIG_HOME` 时，链接放在该目录。若设置了 `BILI_CONFIG_FILE`，脚本会停止，请先确认实际使用的配置，避免管理错文件。
+
+| 相对路径 | 用途 |
+|---|---|
+| `billion-context/billion-context.json` | 压缩策略和 Pi 子代理开关。不要把密钥写入受 Git 跟踪的配置。 |
+| `pi-cc-todo/config.json` | 控制每位负责人能否同时有多个进行中的任务。 |
+| `rpiv-ask-user-question/config.json` | 结构化提问的说明和使用规则。 |
+
+- `./scripts/setup-config.sh --install`：先检查所有源文件是否为 JSON 对象及目标是否冲突。已有同内容普通文件会先在原目录备份为 `*.bak.XXXXXXXX`。不同内容或外部链接会阻止安装；先在本机比较并合并，保留原文件备份后再试。
+- `./scripts/setup-config.sh --check`：只检查文件和链接，不写入。日常修改请直接编辑仓库中的 JSON。**billion-context Web 界面保存时可能用普通文件替换软链接**；保存后运行检查，人工核对两份内容，确认不含凭证后再同步并重新安装。
+- `./scripts/setup-config.sh --unlink`：将受管链接替换为当前内容的普通副本，不删除仓库文件。移动仓库或切换到不含配置的分支前先执行此命令。若需恢复迁移前的版本，另从原目录的备份恢复。
+- `./scripts/test-setup-config.sh`：在临时目录测试安装、重复执行、冲突保护和解除链接，不修改实际插件配置。
 
 ## 在 TUI 中复制内容
 
