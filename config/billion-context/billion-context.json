@@ -1,0 +1,20 @@
+{
+  "pi": {
+    "subagents": false
+  },
+  "providers": {},
+  "compress": {
+    "nudgeGrowthTokens": 240000,
+    "tierNudgeTokens": {
+      "t1": 180000
+    },
+    "maxContextLimit": "55%",
+    "emergencyThresholdPercent": "95%",
+    "preserveRecentMessages": 20,
+    "preserveRecentTokens": 80000,
+    "minCompressRangeChars": 20000,
+    "tiers": true,
+    "promptPack": "lean",
+    "requireUsageSampleForPressure": true
+  }
+}

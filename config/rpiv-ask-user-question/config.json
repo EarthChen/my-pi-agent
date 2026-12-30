@@ -1,0 +1,12 @@
+{
+  "guidance": {
+    "description": "Ask 1-4 structured questions with 2-4 options each. Free-form input and cancellation are built in.",
+    "promptSnippet": "Clarify consequential ambiguity",
+    "promptGuidelines": [
+      "Ask only when unresolved ambiguity requires a user decision. Batch related questions; avoid consecutive calls.",
+      "Use concise labels and explain trade-offs. Put the recommended option first with '(Recommended)'. Never add Other or Type something.",
+      "Use multiSelect when multiple answers apply.",
+      "Use preview for visual comparisons, ASCII mockups, code, diagrams or configurations. Single-select only; omit for simple choices."
+    ]
+  }
+}
