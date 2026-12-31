@@ -25,7 +25,6 @@
     "npm:@vanillagreen/pi-output-policy",
     "npm:@earthchen/pi-skill-hint",
     "npm:pi-context-view",
-    "npm:billion-context",
     "npm:@k03mad/pi-tool-background",
     "../../ai-work/pi-cc-todo",
     "npm:@howaboua/pi-codex-imagegen",
@@ -33,7 +32,8 @@
     "npm:@k03mad/pi-ui-clean-copy",
     "npm:@diegopetrucci/pi-fast",
     "npm:@narumitw/pi-starship",
-    "npm:pi-token-speed"
+    "npm:pi-token-speed",
+    "npm:@narumitw/pi-codex-compact"
   ],
   "lastChangelogVersion": "1.12.0",
   "theme": "dark",
