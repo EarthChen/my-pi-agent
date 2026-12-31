@@ -24,6 +24,7 @@ cd ~/.pi/agent
 |---|---|
 | `settings.json` | 模型、上下文压缩、工具、主题和扩展来源。使用 `pi-mcp-adapter`，禁用内置 MCP。 |
 | `npm/package.json`、`npm/package-lock.json` | npm 扩展依赖及锁定版本，不包含本地路径扩展。 |
+| `pi-codex-compact.json` | `npm:@narumitw/pi-codex-compact` 不固定安装版本。对兼容的 Responses 路由使用 Remote V2，提前在后台准备压缩结果，正式压缩仍由 Pi 触发。 |
 | `subagents.json` | 子代理工具描述与工作流工具的可见性。 |
 | `pi-starship.toml` | `@narumitw/pi-starship` 状态栏布局、颜色和扩展图标。`/starship status` 检查配置，`/fast` 切换加速。`pi-token-speed` 通过 `settings.json` 的 `tokenSpeed` 显示 TPS 和首 Token 延迟（TTFT）。不显示费用。 |
 | `AGENTS.md`、`CLAUDE.md` | 工作规则、验证要求及子代理模型分层。`CLAUDE.md` 是指向 `AGENTS.md` 的符号链接。 |
@@ -34,7 +35,7 @@ cd ~/.pi/agent
 
 | 相对路径 | 用途 |
 |---|---|
-| `billion-context/billion-context.json` | 压缩策略和 Pi 子代理开关。不要把密钥写入受 Git 跟踪的配置。 |
+| `billion-context/billion-context.json` | 保留的旧版配置，当前 Pi 不加载 billion-context。不要把密钥写入受 Git 跟踪的配置。 |
 | `pi-cc-todo/config.json` | 控制每位负责人能否同时有多个进行中的任务。 |
 | `rpiv-ask-user-question/config.json` | 结构化提问的说明和使用规则。 |
 

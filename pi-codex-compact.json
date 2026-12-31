@@ -1,0 +1,5 @@
+{
+  "protocol": "remote-v2",
+  "asyncCompaction": true,
+  "notifyOnFallback": true
+}
