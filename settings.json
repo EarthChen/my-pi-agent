@@ -1,6 +1,12 @@
 {
   "defaultModel": "gpt-6.3-astra",
   "defaultProvider": "openai",
+  "tokenSpeed": {
+    "display": "ttft",
+    "icon": "",
+    "useProviderTokens": true,
+    "countStrategy": "estimate"
+  },
   "enabledModels": [
     "openai/*",
     "magpie/**"
@@ -10,7 +16,6 @@
     "npm:pi-mcp-adapter",
     "npm:pi-lens",
     "npm:@juicesharp/rpiv-ask-user-question",
-    "npm:@narumitw/pi-statusline",
     "npm:@ff-labs/pi-fff",
     "npm:pi-btw",
     "npm:pi-codex-goal",
@@ -25,7 +30,10 @@
     "../../ai-work/pi-cc-todo",
     "npm:@howaboua/pi-codex-imagegen",
     "npm:@saifymatteo/pi-cell-actions",
-    "npm:@k03mad/pi-ui-clean-copy"
+    "npm:@k03mad/pi-ui-clean-copy",
+    "npm:@diegopetrucci/pi-fast",
+    "npm:@narumitw/pi-starship",
+    "npm:pi-token-speed"
   ],
   "lastChangelogVersion": "1.12.0",
   "theme": "dark",
@@ -53,7 +61,8 @@
     "extensionManager": {
       "config": {
         "@vanillagreen/pi-output-policy": {
-          "policyMode": "compact"
+          "policyMode": "compact",
+          "maxTextBlockKb.perTool": "codemode=5"
         }
       }
     }

@@ -1,0 +1,63 @@
+format = """$model${extension_status.fast}$thinking$directory$git_branch$activity$context(
+${extension_status.tokenSpeed})($extension_status)"""
+
+[model]
+symbol = "🤖"
+style = "bold #7aa2f7"
+
+[thinking]
+symbol = "🧠"
+style = "#bb9af7"
+
+[directory]
+symbol = "📁"
+style = "#7dcfff"
+
+[git_branch]
+symbol = "🌿"
+style = "#9ece6a"
+
+[activity]
+disabled = false
+style = "#e0af68"
+
+[context]
+symbol = "🪟"
+display = [
+  { threshold = 0, style = "bold green", hidden = false },
+  { threshold = 60, style = "bold yellow", hidden = false },
+  { threshold = 80, style = "bold red", hidden = false },
+]
+format = "[ $symbol ctx $percentage/$window ]($style)"
+
+[extension_status]
+disabled = false
+format = "([$statuses  ]($style))"
+max_statuses = 10
+
+[extension_status.styles]
+fast = "bold fg:#FFD54F"
+
+tokenSpeed = "fg:#7DCFFF"
+pi-lens-lsp = "fg:#BB9AF7"
+pi-cache-stats = "fg:#9ECE6A"
+
+[extension_status.icons]
+fallback = ""
+pi-lens-lsp = "🧰"
+pi-cache-stats = "📊"
+fast = "⚡"
+tokenSpeed = "🚀"
+accounts = "👤"
+caffeinate = "💊"
+chrome-devtools = "🌐"
+firecrawl = "🔥"
+github-pr = "🔎"
+goal = "🎯"
+google-genai = "✨"
+lsp = "🧰"
+plan-mode = "📝"
+retry = "🔁"
+subagents = "🧑‍🤝‍🧑"
+sync = "🔄"
+usage = "📊"
