@@ -9,6 +9,9 @@ extensions/magpie.ts
 backup-*/
 cc-before-integration.*/
 todo-backup.*/
+/footer-backup-*/
+/pi-starship/
+/pi-statusline.json
 
 # Only the three reviewed plugin configs belong in this public repo.
 /config/*

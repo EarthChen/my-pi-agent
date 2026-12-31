@@ -25,7 +25,7 @@ cd ~/.pi/agent
 | `settings.json` | 模型、上下文压缩、工具、主题和扩展来源。使用 `pi-mcp-adapter`，禁用内置 MCP。 |
 | `npm/package.json`、`npm/package-lock.json` | npm 扩展依赖及锁定版本，不包含本地路径扩展。 |
 | `subagents.json` | 子代理工具描述与工作流工具的可见性。 |
-| `pi-statusline.json` | `@narumitw/pi-statusline` 状态栏设置。 |
+| `pi-starship.toml` | `@narumitw/pi-starship` 状态栏布局、颜色和扩展图标。`/starship status` 检查配置，`/fast` 切换加速。`pi-token-speed` 通过 `settings.json` 的 `tokenSpeed` 显示 TPS 和首 Token 延迟（TTFT）。不显示费用。 |
 | `AGENTS.md`、`CLAUDE.md` | 工作规则、验证要求及子代理模型分层。`CLAUDE.md` 是指向 `AGENTS.md` 的符号链接。 |
 
 ## 管理外部插件配置
@@ -55,4 +55,4 @@ cd ~/.pi/agent
 
 用 `pi install npm:<包名>` 和 `pi remove npm:<包名>` 管理 npm 扩展。提交前一起检查 `settings.json`、`npm/package.json` 和 `npm/package-lock.json`，不要手改锁文件。本地路径扩展只登记在 `settings.json` 中。
 
-只提交可跨机器复用的配置。不要提交 `auth.json`、`mcp-auth.json`、`models.json`、含凭证的本地扩展、会话、诊断日志或备份。Pi 可能将 `deviceId` 和扩展更新提示记录写回 `settings.json`，暂存时排除这些本机状态。
+只提交可跨机器复用的配置。不要提交 `auth.json`、`mcp-auth.json`、`models.json`、含凭证的本地扩展、会话、诊断日志或备份。Pi 可能将 `deviceId`、`radiusIntroShown` 和扩展更新提示记录 `extensionChangelogVersions`写回 `settings.json`，暂存时排除这些本机状态。
